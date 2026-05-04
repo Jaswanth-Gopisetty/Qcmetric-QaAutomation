@@ -1,0 +1,26 @@
+{
+  "name": "qcmetric-qa-automation",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript E2E automation for QcMetric TMS Training Creation",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:cat001": "playwright test tests/trainingCreation/TS-CAT-001",
+    "test:cat002": "playwright test tests/trainingCreation/TS-CAT-002",
+    "test:cat003": "playwright test tests/trainingCreation/TS-CAT-003",
+    "test:cat004": "playwright test tests/trainingCreation/TS-CAT-004",
+    "test:cat005": "playwright test tests/trainingCreation/TS-CAT-005",
+    "test:cat006": "playwright test tests/trainingCreation/TS-CAT-006",
+    "test:cat007": "playwright test tests/trainingCreation/TS-CAT-007",
+    "test:cat008": "playwright test tests/trainingCreation/TS-CAT-008",
+    "test:cat009": "playwright test tests/trainingCreation/TS-CAT-009",
+    "test:cat010": "playwright test tests/trainingCreation/TS-CAT-010"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
