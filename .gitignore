@@ -1,0 +1,26 @@
+﻿# Ignore everything
+*
+
+# Except these files and folders
+!.github/
+!.github/**
+!tests/
+!tests/**
+!utils/
+!utils/**
+!pages/
+!pages/**
+!test-data/
+!test-data/**
+!package-lock.json
+!package.json
+!playwright.config.ts
+!tsconfig.json
+!.gitignore
+
+# Re-ignore noise
+.DS_Store
+._*
+node_modules/
+playwright-report/
+test-results/
